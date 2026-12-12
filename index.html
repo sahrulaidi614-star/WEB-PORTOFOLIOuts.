@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio | Professional Profile</title>
+    <link rel="stylesheet" href="CSS/file.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
+        <nav id="navMenu">
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#skills">Skills</a> <a href="#experience">Experience</a
+          ><a href="#research">Research</a><a href="#support">support terbaik</a><a href="#kenangan">kenangan</a><a href="#contact">Contact</a>
+        </nav>
+   </nav>
+<button id="darkBtn" onclick="toggleDark()" class="nav-button">🌙 Dark</button>
+<a href="#contact" class="nav-button">Let's Talk</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+          <h1>Hello, I'm<br /><span>SAHRUL AIDI</span></h1>
+          <h2>Mahasiswa | Development | AI Enthusiast</h2>
+          <p>
+            Saya adalah akademisi dan praktisi teknologi informasi yang memiliki
+            ketertarikan pada Computer Vision, dan pengembangan teknologi
+            digital.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn-primary"
+              >Explore My Profile <i class="fas fa-arrow-right"></i
+            ></a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="https://github.com/dashboard" aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://scholar.google.com/citations?view_op=new_profile&hl=id&authuser=1"
+              aria-label="Google Scholar"
+              ><i class="fas fa-graduation-cap"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/shrlaidi?srtk=MTVsa3QxOHEwY3Q4MQ=="
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.tiktok.com/@shrulll_12?_r=1&_t=ZS-9BvWilhqZM2"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+            <a href="https://youtube.com/@pojokviral_id?si=_HcqAc5V88XKXfYB"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-bg"></div>
+          <img
+            src="images/propil.jpeg"
+            alt="Foto profil"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'grid';
+            "
+          />
+          <div class="photo-placeholder">
+            <i class="fas fa-user"></i><span>Ganti dengan foto profil</span>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div>
+              <strong>Academic & Research</strong
+              ><small>Technology Enthusiast</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span>ABOUT ME</span>
+          <h2>Discover My <strong>Profile</strong></h2>
+          <p>
+            Mengenal lebih dekat profil, perjalanan, dan bidang keahlian saya.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Profesional dalam bidang teknologi dan pendidikan.</h3>
+            <p>
+              Saya memiliki ketertarikan dalam pengembangan ilmu pengetahuan,
+              penelitian, pendidikan, dan inovasi teknologi. Fokus saya adalah
+              mengembangkan sesuatu solusi berbasis teknologi untuk menjawab
+              berbagai tantangan di era digital yang sangat canggih ini.
+            </p>
+            <p>
+              Melalui kegiatan akademik dan penelitian, saya terus mengembangkan
+              kompetensi dalam bidang Data Science, dan Computer Vision.
+            </p>
+            <a href="images/cv.sahrul aidi.png.jpeg" download class="btn-primary"
+              >Download CV <i class="fas fa-download"></i
+            ></a>
+          </div>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-user"></i>
+              <div><small>Nama Lengkap</small><strong>SAHRUL AIDI</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <small>Profesi</small><strong>Mahasiswa / Development</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <small>Pendidikan</small><strong>Sarjana Student (S1)</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <small>Lokasi</small><strong>Lombok NTB Indonesia</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <small>Email</small><strong>sahrulwah123@gmail.com</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-globe"></i>
+              <div>
+                <small>Website</small><strong>www.lombokakrilik.com</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY EXPERTISE</span>
+          <h2>Professional <strong>Skills</strong></h2>
+          <p>Kompetensi dan bidang keahlian yang saya kembangkan.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i class="fas fa-brain"></i>
+            <h3>Artificial Intelligence</h3>
+            <p>Pengembangan sistem cerdas dan model pembelajaran mesin.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-eye"></i>
+            <h3>Computer Vision</h3>
+            <p>
+              Image Processing, Image Classification, dan Image Segmentation.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Data Science</h3>
+            <p>Data Analysis, Data Mining, dan Predictive Modeling.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-code"></i>
+            <h3>Web Development</h3>
+            <p>
+              Pengembangan aplikasi web menggunakan PHP, HTML, CSS, dan
+              JavaScript.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-book-open"></i>
+            <h3>Academic Research</h3>
+            <p>
+              Penelitian ilmiah, publikasi, dan pengembangan karya akademik.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3>Teaching</h3>
+            <p>Pendidikan, pengajaran, dan pengembangan materi pembelajaran.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY JOURNEY</span>
+          <h2>Education & <strong>Experience</strong></h2>
+          <p>Perjalanan pendidikan dan pengalaman profesional.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2024 - Present</span>
+            <h3>Doctoral Student (S3)</h3>
+            <h4>Universitas Brawijaya</h4>
+            <p>
+              Studi doktoral bidang Ilmu Komputer dengan fokus penelitian
+              Artificial Intelligence dan Computer Vision.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Present</span>
+            <h3>Dosen Tetap</h3>
+            <h4>Perguruan Tinggi</h4>
+            <p>
+              Melaksanakan kegiatan pendidikan, penelitian, dan pengabdian
+              kepada masyarakat.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Previous Education</span>
+            <h3>Master of Computer Science</h3>
+            <h4>Universitas / Institusi</h4>
+            <p>
+              Pendidikan magister dalam bidang ilmu komputer dan teknologi
+              informasi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section research" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY WORK</span>
+          <h2>Research & <strong>Projects</strong></h2>
+          <p>
+            Beberapa bidang penelitian dan pengembangan yang menjadi fokus saya.
+          </p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-robot"></i></div>
+            <span>ARTIFICIAL INTELLIGENCE</span>
+            <h3>Deep Learning for Computer Vision</h3>
+            <p>
+              Pengembangan model deep learning untuk klasifikasi dan analisis
+              citra digital.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-image"></i></div>
+            <span>IMAGE SEGMENTATION</span>
+            <h3>MultiResUNet Optimization</h3>
+            <p>
+              Optimasi hyperparameter arsitektur MultiResUNet menggunakan
+              algoritma metaheuristics.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-database"></i></div>
+            <span>DATA SCIENCE</span>
+            <h3>Machine Learning Research</h3>
+            <p>
+              Implementasi machine learning untuk analisis data dan pengembangan
+              model prediktif.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+<!-- SUPPORT TERBAIK - 6 FOTO -->
+<section class="section support" id="support">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Support <span>Terbaik</span></h2>
+      <p>Mereka yang selalu ada di belakang gue</p>
+    </div>
+
+    <div class="support-grid">
+
+      <!-- FOTO 1 -->
+      <div class="support-card">
+        <div class="support-img">
+          <img src="images/IMG-20250318-WA0087.jpg" alt="Keluarga">
+        </div>
+        <h3>Keluarga</h3>
+        <p class="support-role">Orang Tua & Keluarga</p>
+        <p class="support-kata">"Terima kasih sudah selalu mendoakan dan mendukung gue dari nol sampai bisa sejauh ini."</p>
+        <a href="images/IMG-20250318-WA0087.jpg">liat</a>
+      </div>
+
+      <!-- FOTO 2 -->
+      <div class="support-card">
+        <div class="support-img">
+          <img src="images/IMG-20261112-WA0088.jpg" alt="PASANGAN">
+        </div>
+        <h3>PASANGAN</h3>
+        <p class="support-role">PACAR TERCINTA</p>
+        <p class="support-kata">"Yang selalu nemenin begadang, belajar bareng, ngingetin gue kalo mulai males, dia selalu semangetin gw disaat gw terpuruk, makasih banget sayang aku akan selalu sayang pada mu, makasih sudah bertahan sejauh ini"</p>
+        <a href="images/IMG-20261112-WA0088.jpg">lihat</a>
+      </div>
+
+      <!-- FOTO 3 -->
+      <div class="support-card">
+        <div class="support-img">
+          <img src="images/KELAS.jpg" alt="temen kelas">
+        </div>
+        <h3>TEMEN KELAS</h3>
+        <p class="support-role">TEMEN KELAS SEPERJUANGAN</p>
+        <p class="support-kata">"Kepada Temen Kkelas ku Semoga Kita Tetap Sama-Sama Terus ya, Semoga Kita Bisa Semua Bisa Sampai Wisuda atau Lulus Dengan Cepat Dan Dengan Nilai Terbaik"</p>
+        <a href="images/KELAS.jpg">lihat</a>
+      </div>
+
+      <!-- FOTO 4 -->
+      <div class="support-card">
+        <div class="support-img">
+          <img src="images/SAHABAT.jpg" alt="Sahabat">
+        </div>
+        <h3>SAHABAT</h3>
+        <p class="support-role">SAHABAT TERBAIK</p>
+        <p class="support-kata">"Makasih Telah Jadi Sahabatku Makasih Banget Kepada Kalian Karna Kalianlah Yang Selalu Ngebantu Aku Disaat Dalem Masa Terpuruk, Jangan Pernah Berubahya"</p>
+        <a href="images/SAHABAT.jpg">lihat</a>
+      </div>
+
+      <!-- FOTO 5 -->
+      <div class="support-card">
+        <div class="support-img">
+          <img src="images/orang spesial.jpeg" alt="Orang Spesial">
+        </div>
+        <h3>Orang Spesial</h3>
+        <p class="support-role">Dua Penyemangatku</p>
+        <p class="support-kata">"Mereka Adalah Dua Orang Yang Sangat Penting Dan Sangat Spesial Dikehidupanku, Mereka Adalah Segalanya Bagiku, Semoga Meraka Tetap Disisiku Dan Bisa Dampingi Aku Sampe Sukses Dan Bisa Menikmati Hasil Kerja Kerasku, Inilah Dua Wanita Hebatku."</p>
+        <a href="images/orang spesial.jpeg">lihat</a>
+      </div>
+
+      <!-- FOTO 6 -->
+      <div class="support-card">
+        <div class="support-img">
+          <img src="images/DIRIKU.jpg" alt="DIRIKU SENDIRI">
+        </div>
+        <h3>DIRIKU SENDIRI</h3>
+        <p class="support-role">DIRIKU SENDIRI</p>
+        <p class="support-kata">"Untuk Diriku Sendiri Makasih Banget Udah Bertahan Sejauh Ini, Aku Tau Kamu Capek Tapi Kamu Tetap Bertahan Makasih, Semangatya Perjalanan Kita Masih Jauh Jadi Tetap Semangatya.</p>
+        <a href="images/DIRIKU.jpg">lihat</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<style>
+  .love-terbang {
+    position: absolute;
+    font-size: 22px;
+    animation: naik 3s linear infinite;
+    pointer-events: none;
+    opacity: 0;
+  }
+  @keyframes naik {
+    0% { transform: translateY(0) scale(0.5); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translateY(-180px) scale(1.2) rotate(20deg); opacity: 0; }
+  }
+  .love-gede {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  font-size: 470px;
+  line-height: 1;
+  z-index: 0;
+  pointer-events: none;
+  color: transparent;
+  -webkit-text-stroke: 6px #ff4d6d;
+  animation: detak 1.5s ease-in-out infinite;
+}
+@keyframes detak {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.06); }
+}
+</style>
+<section id="kenangan" style="text-align:center; padding:50px 20px;">
+  <h2>Kenangan Bersama Orang Tercinta ❤️</h2>
+  <p>Klik fotonya untuk liat kenangan berikutnya</p>
+
+<div style="position:relative; width:300px; margin:0 auto;">
+  <span class="love-terbang" style="left:-25px; top:50px;">❤️</span>
+  <span class="love-terbang" style="left:305px; top:80px; animation-delay:0.8s;">💕</span>
+  <span class="love-terbang" style="left:-30px; top:150px; animation-delay:1.5s;">💖</span>
+  <span class="love-terbang" style="left:310px; top:180px; animation-delay:0.4s;">❤️</span>
+  <div class="love-gede">❤️</div>
+  <span class="love-terbang" style="left:140px; top:-10px; animation-delay:1.1s;">💗</span>
+
+ <div id="tumpukan" onclick="gantiFoto()" style="position:relative; width:300px; height:380px; margin:30px auto; cursor:pointer;">
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(-4deg);">
+    <img src="images/foto1.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;">  ❤️</p>
+  </div>
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(3deg);">
+    <img src="images/foto2.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;"> 💕</p>
+  </div>
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(-2deg);">
+    <img src="images/foto3.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;">saat ngerayain ulang tahunnya yang ke 19 ✨</p>
+  </div>
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(5deg);">
+    <img src="images/foto4.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;">dia ngerayain ultah aku  💕</p>
+  </div>
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(-3deg);">
+    <img src="images/foto5.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;"> disini ibu saya hadir di saat saya lulus sma dan ngasih buket🥰</p>
+  </div>
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(2deg);">
+    <img src="images/foto6.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;"> momen ini saya mendapatkan penghagaan di nonakademik💫</p>💫🌸
+  </div>
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(-5deg);">
+    <img src="images/foto7.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;">disini moment paling bahagia karna kumpul sama semua keluarga dan becerita banyak tampa liat waktu 💫</p>
+  </div>
+  <div class="kartu-foto" style="position:absolute; inset:0; background:white; padding:10px 10px 60px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.2); transform:rotate(4deg);">
+    <img src="images/foto8.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    <p style="color:black;"> disini saat lebaran bersama ibu dan bibik saya ❤️</p>
+  </div>
+</div>
+  </div>
+  <p>👆 Klik fotonya ya!</p>
+</section>
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span>GET IN TOUCH</span>
+          <h2>Let's Work Together</h2>
+          <p>
+            Terbuka untuk kolaborasi penelitian, publikasi ilmiah, pengembangan
+            teknologi, dan kerja sama akademik.
+          </p>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sahrulwah123@gmail.com" target="_blank" class="btn-primary">Contact email ini <i class="fas fa-paper-plane"></i></a>
+          ></a>
+        </div>
+      </div>
+    </section>
+  
+    <footer>
+      <div class="container footer-content">
+        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
+        <p>© 2026 Personal Portfolio. All Rights Reserved.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/feed/"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="https://github.com/dashboard"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="https://www.instagram.com/shrlaidi?srtk=MTVsa3QxOHEwY3Q4MQ=="
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="https://www.tiktok.com/@shrulll_12?_r=1&_t=ZS-9BvWilhqZM2"
+            ><i class="fab fa-tiktok"></i
+          ></a>
+          <a href="https://youtube.com/@pojokviral_id?si=_HcqAc5V88XKXfYB"
+            ><i class="fab fa-youtube"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="propil.jpeg"></script>
+    <script>
+function toggleDark() {
+  const html = document.documentElement;
+  if (html.getAttribute('data-theme') === 'dark') {
+    html.removeAttribute('data-theme');
+    document.getElementById('darkBtn').innerHTML = '🌙 Dark';
+  } else {
+    html.setAttribute('data-theme', 'dark');
+    document.getElementById('darkBtn').innerHTML = '☀️ Light';
+  }
+}
+</script>
+<script>
+function gantiFoto() {
+  const t = document.getElementById('tumpukan');
+  const pertama = t.firstElementChild;
+  t.appendChild(pertama);
+  const kartu = t.querySelectorAll('.kartu-foto');
+  kartu.forEach((k, i) => {
+    k.style.zIndex = kartu.length - i;
+  });
+}
+</script>
+
+<script>
+document.getElementById('menuToggle').addEventListener('click', function() {
+  document.getElementById('navMenu').classList.toggle('show');
+});
+</script>
+
+  </body>
+</html>
